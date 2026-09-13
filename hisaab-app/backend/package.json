@@ -1,0 +1,13 @@
+{
+  "name": "hisaab-backend",
+  "version": "1.0.0",
+  "description": "Backend for Hisaab UPI tracker: stores transactions and runs AI categorization",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5"
+  }
+}

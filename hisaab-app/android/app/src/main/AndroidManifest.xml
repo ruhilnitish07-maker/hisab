@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:label="Hisaab"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@style/Theme.Hisaab"
+        android:usesCleartextTraffic="true">
+        <!-- usesCleartextTraffic is only for local dev against http://10.0.2.2:3000
+             Remove this once your backend is on https:// -->
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="Hisaab">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".UpiNotificationListener"
+            android:label="Hisaab Notification Access"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>
